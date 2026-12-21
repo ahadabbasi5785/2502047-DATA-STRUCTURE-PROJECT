@@ -1,0 +1,32 @@
+VIVA GUIDE - line numbers in code.cpp (in Dev-C++ press Ctrl+G to jump)
+
+Line 27  - OOP - CLASSES. Each class holds its data and its own print function.
+Line 43  - OOP - INHERITANCE. Person is the base class of Customer.
+Line 121  - LINKED LIST, QUEUE, STACK and TREE nodes
+Line 134  - OOP - ENCAPSULATION: data is private, only run() and the constructor are public
+Line 255  - email check - no spaces, one @, a name before it, ends with .com
+Line 379  - HASH TABLE - insert (separate chaining)
+Line 410  - HASH TABLE - search
+Line 460  - check for double booking
+Line 489  - FILE HANDLING - saving records
+Line 566  - STACK - push (LIFO)
+Line 574  - QUEUE - add at rear (FIFO)
+Line 584  - QUEUE - remove from front
+Line 597  - FILE HANDLING - loading records
+Line 819  - BINARY SEARCH TREE - insert (recursion)
+Line 836  - BINARY SEARCH TREE - search
+Line 855  - give a free room to the first in queue
+Line 929  - booking history of one customer (menu 3-6 and menu 12-1)
+Line 941  - reading a text file (menu 6-2 and menu 12-4)
+Line 952  - counting rooms on a date (inventory, statistics, report)
+Line 1084  - register customer (linked list insert)
+Line 1197  - book a room
+Line 1258  - modify reservation
+Line 1426  - cancel reservation
+Line 1477  - search rooms
+Line 1532  - BUBBLE SORT
+Line 1572  - bill calculation
+Line 1905  - GRAPH and BFS shortest route
+Line 1980  - OOP - CONSTRUCTOR
+Line 1995  - OOP - DESTRUCTOR
+Line 2054  - OOP - OBJECT creation
